@@ -1,0 +1,1 @@
+https://github.com/itsToggle/plex_debrid.wiki.git
